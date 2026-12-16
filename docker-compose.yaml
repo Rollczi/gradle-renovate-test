@@ -1,7 +1,7 @@
 version: '3.8'
 services:
   db:
-    image: postgres:15.3
+    image: postgres:15.20@sha256:02a881146a11991876f2cdabee286fab4bacdea14250daab39a0da1aa8462ae1
     environment:
       POSTGRES_PASSWORD: password
 
